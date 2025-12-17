@@ -122,6 +122,5 @@ To run the project, open a terminal and execute:
 ````bash
 pip install -r requirements.txt
 
-```bash
 jupyter notebook test.ipynb
 ````
