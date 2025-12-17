@@ -38,11 +38,6 @@ To run this project, you will need Python installed along with the libraries lis
 1.  Clone this repository or download the files.
 2.  Install the required dependencies using pip:
 
-````bash
-pip install -r requirements.txt
-
-
----
 
 ## 📌 Methodology
 
@@ -122,6 +117,10 @@ The notebook generates the following visual outputs:
 ## 🚀 Usage
 
 To run the project, open a terminal and execute:
+
+
+````bash
+pip install -r requirements.txt
 
 ```bash
 jupyter notebook test.ipynb
